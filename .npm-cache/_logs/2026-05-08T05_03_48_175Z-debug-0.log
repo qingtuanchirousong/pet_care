@@ -1,0 +1,326 @@
+0 verbose cli D:\develop\nodejs\node.exe D:\develop\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v20.20.2
+3 silly config load:file:D:\develop\nvm\v20.20.2\node_modules\npm\npmrc
+4 silly config load:file:D:\ai顾问\.npmrc
+5 silly config load:file:C:\Users\Administrator\.npmrc
+6 silly config load:file:D:\Program Files\nodejs\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".\\.npm-cache"
+9 verbose logfile logs-max:10 dir:D:\ai顾问\.npm-cache\_logs\2026-05-08T05_03_48_175Z-
+10 verbose logfile D:\ai顾问\.npm-cache\_logs\2026-05-08T05_03_48_175Z-debug-0.log
+11 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly fetch manifest next@^15.5.0
+15 silly packumentCache full:https://registry.npmmirror.com/next cache-miss
+16 http fetch GET 200 https://registry.npmmirror.com/next 1533ms (cache updated)
+17 silly packumentCache full:https://registry.npmmirror.com/next set size:3303365 disposed:false
+18 silly fetch manifest @opentelemetry/api@^1.1.0
+19 silly packumentCache full:https://registry.npmmirror.com/@opentelemetry%2fapi cache-miss
+20 http fetch GET 200 https://registry.npmmirror.com/@opentelemetry%2fapi 113ms (cache revalidated)
+21 silly packumentCache full:https://registry.npmmirror.com/@opentelemetry%2fapi set size:222554 disposed:false
+22 silly fetch manifest @playwright/test@^1.51.1
+23 silly packumentCache full:https://registry.npmmirror.com/@playwright%2ftest cache-miss
+24 http fetch GET 200 https://registry.npmmirror.com/@playwright%2ftest 704ms (cache updated)
+25 silly packumentCache full:https://registry.npmmirror.com/@playwright%2ftest set size:1705908 disposed:false
+26 silly fetch manifest babel-plugin-react-compiler@*
+27 silly packumentCache full:https://registry.npmmirror.com/babel-plugin-react-compiler cache-miss
+28 http fetch GET 200 https://registry.npmmirror.com/babel-plugin-react-compiler 240ms (cache updated)
+29 silly packumentCache full:https://registry.npmmirror.com/babel-plugin-react-compiler set size:170007 disposed:false
+30 silly fetch manifest react@^19.0.0
+31 silly packumentCache full:https://registry.npmmirror.com/react cache-miss
+32 http fetch GET 200 https://registry.npmmirror.com/react 158ms (cache revalidated)
+33 silly packumentCache full:https://registry.npmmirror.com/react set size:6383124 disposed:false
+34 silly fetch manifest react-dom@^19.0.0
+35 silly packumentCache full:https://registry.npmmirror.com/react-dom cache-miss
+36 http fetch GET 200 https://registry.npmmirror.com/react-dom 138ms (cache revalidated)
+37 silly packumentCache full:https://registry.npmmirror.com/react-dom set size:8573744 disposed:false
+38 silly fetch manifest sass@^1.3.0
+39 silly packumentCache full:https://registry.npmmirror.com/sass cache-miss
+40 http fetch GET 200 https://registry.npmmirror.com/sass 142ms (cache revalidated)
+41 silly packumentCache full:https://registry.npmmirror.com/sass set size:600925 disposed:false
+42 silly placeDep ROOT next@15.5.18 REPLACE for: pet-grooming-next@1.0.0 want: ^15.5.0
+43 silly fetch manifest @next/env@15.5.18
+44 silly packumentCache full:https://registry.npmmirror.com/@next%2fenv cache-miss
+45 silly fetch manifest @next/swc-darwin-arm64@15.5.18
+46 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-darwin-arm64 cache-miss
+47 silly fetch manifest @next/swc-darwin-x64@15.5.18
+48 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-darwin-x64 cache-miss
+49 silly fetch manifest @next/swc-linux-arm64-gnu@15.5.18
+50 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-arm64-gnu cache-miss
+51 silly fetch manifest @next/swc-linux-arm64-musl@15.5.18
+52 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-arm64-musl cache-miss
+53 silly fetch manifest @next/swc-linux-x64-gnu@15.5.18
+54 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-x64-gnu cache-miss
+55 silly fetch manifest @next/swc-linux-x64-musl@15.5.18
+56 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-x64-musl cache-miss
+57 silly fetch manifest @next/swc-win32-arm64-msvc@15.5.18
+58 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-win32-arm64-msvc cache-miss
+59 silly fetch manifest @next/swc-win32-x64-msvc@15.5.18
+60 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-win32-x64-msvc cache-miss
+61 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-darwin-x64 1194ms (cache updated)
+62 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-darwin-x64 set size:1129220 disposed:false
+63 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-linux-x64-musl 4749ms (cache updated)
+64 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-x64-musl set size:1102888 disposed:false
+65 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-linux-arm64-musl 4856ms (cache updated)
+66 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-arm64-musl set size:1107972 disposed:false
+67 http fetch GET 200 https://registry.npmmirror.com/@next%2fenv 5058ms (cache updated)
+68 silly packumentCache full:https://registry.npmmirror.com/@next%2fenv set size:1236252 disposed:false
+69 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-linux-arm64-gnu 5205ms (cache updated)
+70 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-arm64-gnu set size:1108275 disposed:false
+71 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-darwin-arm64 5301ms (cache updated)
+72 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-darwin-arm64 set size:1134425 disposed:false
+73 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-win32-x64-msvc 5367ms (cache updated)
+74 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-win32-x64-msvc set size:1131128 disposed:false
+75 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-win32-arm64-msvc 5460ms (cache updated)
+76 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-win32-arm64-msvc set size:1108397 disposed:false
+77 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-linux-x64-gnu 5524ms (cache updated)
+78 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-x64-gnu set size:1135717 disposed:false
+79 silly placeDep ROOT @next/env@15.5.18 OK for: next@15.5.18 want: 15.5.18
+80 silly placeDep ROOT @next/swc-darwin-arm64@15.5.18 OK for: next@15.5.18 want: 15.5.18
+81 silly placeDep ROOT @next/swc-darwin-x64@15.5.18 OK for: next@15.5.18 want: 15.5.18
+82 silly placeDep ROOT @next/swc-linux-arm64-gnu@15.5.18 OK for: next@15.5.18 want: 15.5.18
+83 silly placeDep ROOT @next/swc-linux-arm64-musl@15.5.18 OK for: next@15.5.18 want: 15.5.18
+84 silly placeDep ROOT @next/swc-linux-x64-gnu@15.5.18 OK for: next@15.5.18 want: 15.5.18
+85 silly placeDep ROOT @next/swc-linux-x64-musl@15.5.18 OK for: next@15.5.18 want: 15.5.18
+86 silly placeDep ROOT @next/swc-win32-arm64-msvc@15.5.18 OK for: next@15.5.18 want: 15.5.18
+87 silly placeDep ROOT @next/swc-win32-x64-msvc@15.5.18 OK for: next@15.5.18 want: 15.5.18
+88 silly reify mark retired [ 'D:\\ai顾问\\node_modules\\@next\\env' ]
+89 silly reify mark retired [ 'D:\\ai顾问\\node_modules\\@next\\swc-win32-x64-msvc' ]
+90 silly reify mark retired [
+90 silly reify   'D:\\ai顾问\\node_modules\\baseline-browser-mapping',
+90 silly reify   'D:\\ai顾问\\node_modules\\.bin\\baseline-browser-mapping',
+90 silly reify   'D:\\ai顾问\\node_modules\\.bin\\baseline-browser-mapping.cmd',
+90 silly reify   'D:\\ai顾问\\node_modules\\.bin\\baseline-browser-mapping.ps1'
+90 silly reify ]
+91 silly reify mark retired [
+91 silly reify   'D:\\ai顾问\\node_modules\\next',
+91 silly reify   'D:\\ai顾问\\node_modules\\.bin\\next',
+91 silly reify   'D:\\ai顾问\\node_modules\\.bin\\next.cmd',
+91 silly reify   'D:\\ai顾问\\node_modules\\.bin\\next.ps1'
+91 silly reify ]
+92 silly reify moves {
+92 silly reify   'D:\\ai顾问\\node_modules\\@next\\env': 'D:\\ai顾问\\node_modules\\@next\\.env-qfwYcdya',
+92 silly reify   'D:\\ai顾问\\node_modules\\@next\\swc-win32-x64-msvc': 'D:\\ai顾问\\node_modules\\@next\\.swc-win32-x64-msvc-4VA1Xyw9',
+92 silly reify   'D:\\ai顾问\\node_modules\\baseline-browser-mapping': 'D:\\ai顾问\\node_modules\\.baseline-browser-mapping-KjzygG9B',
+92 silly reify   'D:\\ai顾问\\node_modules\\.bin\\baseline-browser-mapping': 'D:\\ai顾问\\node_modules\\.bin\\.baseline-browser-mapping-muZqTlk3',
+92 silly reify   'D:\\ai顾问\\node_modules\\.bin\\baseline-browser-mapping.cmd': 'D:\\ai顾问\\node_modules\\.bin\\.baseline-browser-mapping.cmd-AUCpQADj',
+92 silly reify   'D:\\ai顾问\\node_modules\\.bin\\baseline-browser-mapping.ps1': 'D:\\ai顾问\\node_modules\\.bin\\.baseline-browser-mapping.ps1-u7pKFpGZ',
+92 silly reify   'D:\\ai顾问\\node_modules\\next': 'D:\\ai顾问\\node_modules\\.next-wWRBVCYF',
+92 silly reify   'D:\\ai顾问\\node_modules\\.bin\\next': 'D:\\ai顾问\\node_modules\\.bin\\.next-CK3BbR9S',
+92 silly reify   'D:\\ai顾问\\node_modules\\.bin\\next.cmd': 'D:\\ai顾问\\node_modules\\.bin\\.next.cmd-VPIT3iAI',
+92 silly reify   'D:\\ai顾问\\node_modules\\.bin\\next.ps1': 'D:\\ai顾问\\node_modules\\.bin\\.next.ps1-yzQU6f8G'
+92 silly reify }
+93 silly audit bulk request {
+93 silly audit   '@emnapi/runtime': [ '1.10.0' ],
+93 silly audit   '@img/colour': [ '1.1.0' ],
+93 silly audit   '@img/sharp-darwin-arm64': [ '0.34.5' ],
+93 silly audit   '@img/sharp-darwin-x64': [ '0.34.5' ],
+93 silly audit   '@img/sharp-libvips-darwin-arm64': [ '1.2.4' ],
+93 silly audit   '@img/sharp-libvips-darwin-x64': [ '1.2.4' ],
+93 silly audit   '@img/sharp-libvips-linux-arm': [ '1.2.4' ],
+93 silly audit   '@img/sharp-libvips-linux-arm64': [ '1.2.4' ],
+93 silly audit   '@img/sharp-libvips-linux-ppc64': [ '1.2.4' ],
+93 silly audit   '@img/sharp-libvips-linux-riscv64': [ '1.2.4' ],
+93 silly audit   '@img/sharp-libvips-linux-s390x': [ '1.2.4' ],
+93 silly audit   '@img/sharp-libvips-linux-x64': [ '1.2.4' ],
+93 silly audit   '@img/sharp-libvips-linuxmusl-arm64': [ '1.2.4' ],
+93 silly audit   '@img/sharp-libvips-linuxmusl-x64': [ '1.2.4' ],
+93 silly audit   '@img/sharp-linux-arm': [ '0.34.5' ],
+93 silly audit   '@img/sharp-linux-arm64': [ '0.34.5' ],
+93 silly audit   '@img/sharp-linux-ppc64': [ '0.34.5' ],
+93 silly audit   '@img/sharp-linux-riscv64': [ '0.34.5' ],
+93 silly audit   '@img/sharp-linux-s390x': [ '0.34.5' ],
+93 silly audit   '@img/sharp-linux-x64': [ '0.34.5' ],
+93 silly audit   '@img/sharp-linuxmusl-arm64': [ '0.34.5' ],
+93 silly audit   '@img/sharp-linuxmusl-x64': [ '0.34.5' ],
+93 silly audit   '@img/sharp-wasm32': [ '0.34.5' ],
+93 silly audit   '@img/sharp-win32-arm64': [ '0.34.5' ],
+93 silly audit   '@img/sharp-win32-ia32': [ '0.34.5' ],
+93 silly audit   '@img/sharp-win32-x64': [ '0.34.5' ],
+93 silly audit   '@swc/helpers': [ '0.5.15' ],
+93 silly audit   'caniuse-lite': [ '1.0.30001792' ],
+93 silly audit   'client-only': [ '0.0.1' ],
+93 silly audit   'detect-libc': [ '2.1.2' ],
+93 silly audit   nanoid: [ '3.3.12' ],
+93 silly audit   picocolors: [ '1.1.1' ],
+93 silly audit   postcss: [ '8.4.31' ],
+93 silly audit   react: [ '19.2.6' ],
+93 silly audit   'react-dom': [ '19.2.6' ],
+93 silly audit   scheduler: [ '0.27.0' ],
+93 silly audit   semver: [ '7.7.4' ],
+93 silly audit   sharp: [ '0.34.5' ],
+93 silly audit   'source-map-js': [ '1.2.1' ],
+93 silly audit   'styled-jsx': [ '5.1.6' ],
+93 silly audit   tslib: [ '2.8.1' ],
+93 silly audit   next: [ '15.5.18' ],
+93 silly audit   '@next/env': [ '15.5.18' ],
+93 silly audit   '@next/swc-darwin-arm64': [ '15.5.18' ],
+93 silly audit   '@next/swc-darwin-x64': [ '15.5.18' ],
+93 silly audit   '@next/swc-linux-arm64-gnu': [ '15.5.18' ],
+93 silly audit   '@next/swc-linux-arm64-musl': [ '15.5.18' ],
+93 silly audit   '@next/swc-linux-x64-gnu': [ '15.5.18' ],
+93 silly audit   '@next/swc-linux-x64-musl': [ '15.5.18' ],
+93 silly audit   '@next/swc-win32-arm64-msvc': [ '15.5.18' ],
+93 silly audit   '@next/swc-win32-x64-msvc': [ '15.5.18' ]
+93 silly audit }
+94 verbose reify failed optional dependency D:\ai顾问\node_modules\@next\swc-win32-arm64-msvc
+95 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@next\\swc-win32-arm64-msvc' ]
+96 verbose reify failed optional dependency D:\ai顾问\node_modules\@next\swc-linux-x64-musl
+97 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@next\\swc-linux-x64-musl' ]
+98 verbose reify failed optional dependency D:\ai顾问\node_modules\@next\swc-linux-x64-gnu
+99 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@next\\swc-linux-x64-gnu' ]
+100 verbose reify failed optional dependency D:\ai顾问\node_modules\@next\swc-linux-arm64-musl
+101 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@next\\swc-linux-arm64-musl' ]
+102 verbose reify failed optional dependency D:\ai顾问\node_modules\@next\swc-linux-arm64-gnu
+103 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@next\\swc-linux-arm64-gnu' ]
+104 verbose reify failed optional dependency D:\ai顾问\node_modules\@next\swc-darwin-x64
+105 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@next\\swc-darwin-x64' ]
+106 verbose reify failed optional dependency D:\ai顾问\node_modules\@next\swc-darwin-arm64
+107 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@next\\swc-darwin-arm64' ]
+108 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-win32-ia32
+109 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-win32-ia32' ]
+110 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-win32-arm64
+111 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-win32-arm64' ]
+112 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-wasm32
+113 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-wasm32' ]
+114 verbose reify failed optional dependency D:\ai顾问\node_modules\@emnapi\runtime
+115 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@emnapi\\runtime' ]
+116 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-linuxmusl-x64
+117 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-linuxmusl-x64' ]
+118 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-linuxmusl-arm64
+119 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-linuxmusl-arm64' ]
+120 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-linux-x64
+121 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-linux-x64' ]
+122 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-linux-s390x
+123 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-linux-s390x' ]
+124 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-linux-riscv64
+125 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-linux-riscv64' ]
+126 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-linux-ppc64
+127 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-linux-ppc64' ]
+128 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-linux-arm64
+129 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-linux-arm64' ]
+130 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-linux-arm
+131 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-linux-arm' ]
+132 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-linuxmusl-x64
+133 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-linuxmusl-x64' ]
+134 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-linuxmusl-arm64
+135 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-linuxmusl-arm64' ]
+136 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-linux-x64
+137 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-linux-x64' ]
+138 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-linux-s390x
+139 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-linux-s390x' ]
+140 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-linux-riscv64
+141 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-linux-riscv64' ]
+142 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-linux-ppc64
+143 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-linux-ppc64' ]
+144 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-linux-arm64
+145 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-linux-arm64' ]
+146 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-linux-arm
+147 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-linux-arm' ]
+148 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-darwin-x64
+149 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-darwin-x64' ]
+150 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-darwin-arm64
+151 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-darwin-arm64' ]
+152 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-darwin-x64
+153 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-darwin-x64' ]
+154 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-darwin-arm64
+155 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-darwin-arm64' ]
+156 silly tarball no local data for next@https://registry.npmmirror.com/next/-/next-15.5.18.tgz. Extracting by manifest.
+157 silly tarball no local data for @next/swc-win32-x64-msvc@https://registry.npmmirror.com/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-15.5.18.tgz. Extracting by manifest.
+158 silly tarball no local data for @next/env@https://registry.npmmirror.com/@next/env/-/env-15.5.18.tgz. Extracting by manifest.
+159 http fetch POST 404 https://registry.npmmirror.com/-/npm/v1/security/advisories/bulk 82ms
+160 silly audit bulk request failed [object Object]
+161 http fetch POST 404 https://registry.npmmirror.com/-/npm/v1/security/audits/quick 48ms
+162 verbose audit error HttpErrorGeneral: 404 Not Found - POST https://registry.npmmirror.com/-/npm/v1/security/audits/quick - [NOT_IMPLEMENTED] /-/npm/v1/security/* not implemented yet
+162 verbose audit error     at D:\develop\nvm\v20.20.2\node_modules\npm\node_modules\npm-registry-fetch\lib\check-response.js:95:15
+162 verbose audit error     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+162 verbose audit error     at async [getReport] (D:\develop\nvm\v20.20.2\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:336:21)
+162 verbose audit error     at async AuditReport.run (D:\develop\nvm\v20.20.2\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:106:19) {
+162 verbose audit error   headers: [Object: null prototype] {
+162 verbose audit error     server: [ 'Tengine' ],
+162 verbose audit error     date: [ 'Fri, 08 May 2026 05:03:58 GMT' ],
+162 verbose audit error     'content-type': [ 'application/json' ],
+162 verbose audit error     'transfer-encoding': [ 'chunked' ],
+162 verbose audit error     connection: [ 'keep-alive' ],
+162 verbose audit error     'strict-transport-security': [ 'max-age=5184000' ],
+162 verbose audit error     via: [ 'kunlun2.cn9185[,404666]' ],
+162 verbose audit error     'timing-allow-origin': [ '*' ],
+162 verbose audit error     eagleid: [ 'b7ccf08717782166387238333e' ],
+162 verbose audit error     'x-fetch-attempts': [ '1' ]
+162 verbose audit error   },
+162 verbose audit error   statusCode: 404,
+162 verbose audit error   code: 'E404',
+162 verbose audit error   method: 'POST',
+162 verbose audit error   uri: 'https://registry.npmmirror.com/-/npm/v1/security/audits/quick',
+162 verbose audit error   body: {
+162 verbose audit error     error: '[NOT_IMPLEMENTED] /-/npm/v1/security/* not implemented yet'
+162 verbose audit error   },
+162 verbose audit error   pkgid: undefined
+162 verbose audit error }
+163 silly audit error [object Object]
+164 silly audit report null
+165 http fetch GET 200 https://cdn.npmmirror.com/packages/%40next/env/15.5.18/env-15.5.18.tgz 319ms (cache miss)
+166 http fetch GET 200 https://cdn.npmmirror.com/packages/next/15.5.18/next-15.5.18.tgz 54603ms (cache miss)
+167 http fetch GET 200 https://cdn.npmmirror.com/packages/%40next/swc-win32-x64-msvc/15.5.18/swc-win32-x64-msvc-15.5.18.tgz 62497ms (cache miss)
+168 info run sharp@0.34.5 install node_modules/sharp node install/check.js || npm run build
+169 info run sharp@0.34.5 install { code: 'EPERM', signal: undefined }
+170 verbose reify failed optional dependency D:\ai顾问\node_modules\sharp
+171 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\sharp' ]
+172 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\colour
+173 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\colour' ]
+174 verbose reify failed optional dependency D:\ai顾问\node_modules\detect-libc
+175 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\detect-libc' ]
+176 verbose reify failed optional dependency D:\ai顾问\node_modules\semver
+177 silly reify mark deleted [
+177 silly reify   'D:\\ai顾问\\node_modules\\semver',
+177 silly reify   'D:\\ai顾问\\node_modules\\.bin\\semver',
+177 silly reify   'D:\\ai顾问\\node_modules\\.bin\\semver.cmd',
+177 silly reify   'D:\\ai顾问\\node_modules\\.bin\\semver.ps1'
+177 silly reify ]
+178 silly ADD
+179 silly ADD
+180 silly ADD
+181 silly ADD
+182 silly ADD
+183 silly ADD
+184 silly ADD
+185 silly ADD
+186 silly ADD
+187 silly ADD
+188 silly ADD
+189 silly ADD
+190 silly ADD
+191 silly ADD
+192 silly ADD
+193 silly ADD
+194 silly ADD
+195 silly ADD
+196 silly ADD
+197 silly ADD
+198 silly ADD
+199 silly ADD
+200 silly ADD
+201 silly ADD
+202 silly ADD
+203 silly ADD
+204 silly ADD
+205 silly ADD
+206 silly ADD
+207 silly ADD
+208 silly ADD
+209 silly ADD
+210 silly ADD
+211 silly ADD
+212 silly ADD
+213 silly CHANGE node_modules/next
+214 silly REMOVE node_modules/baseline-browser-mapping
+215 silly CHANGE node_modules/@next/swc-win32-x64-msvc
+216 silly CHANGE node_modules/@next/env
+217 verbose cwd D:\ai顾问
+218 verbose os Windows_NT 10.0.26200
+219 verbose node v20.20.2
+220 verbose npm  v10.8.2
+221 verbose exit 0
+222 info ok

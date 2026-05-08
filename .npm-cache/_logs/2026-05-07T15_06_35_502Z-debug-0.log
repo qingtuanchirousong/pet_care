@@ -1,0 +1,565 @@
+0 verbose cli D:\develop\nodejs\node.exe D:\develop\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v20.20.2
+3 silly config load:file:D:\develop\nvm\v20.20.2\node_modules\npm\npmrc
+4 silly config load:file:D:\ai顾问\.npmrc
+5 silly config load:file:C:\Users\Administrator\.npmrc
+6 silly config load:file:D:\Program Files\nodejs\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".\\.npm-cache"
+9 verbose logfile logs-max:10 dir:D:\ai顾问\.npm-cache\_logs\2026-05-07T15_06_35_502Z-
+10 verbose logfile D:\ai顾问\.npm-cache\_logs\2026-05-07T15_06_35_502Z-debug-0.log
+11 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly fetch manifest next@^16.0.0
+15 silly packumentCache full:https://registry.npmmirror.com/next cache-miss
+16 http fetch GET 200 https://registry.npmmirror.com/npm 579ms
+17 http fetch GET 200 https://registry.npmmirror.com/next 1036ms (cache miss)
+18 silly packumentCache full:https://registry.npmmirror.com/next set size:3299294 disposed:false
+19 silly fetch manifest @opentelemetry/api@^1.1.0
+20 silly packumentCache full:https://registry.npmmirror.com/@opentelemetry%2fapi cache-miss
+21 http fetch GET 200 https://registry.npmmirror.com/@opentelemetry%2fapi 117ms (cache miss)
+22 silly packumentCache full:https://registry.npmmirror.com/@opentelemetry%2fapi set size:34930 disposed:false
+23 silly fetch manifest @playwright/test@^1.51.1
+24 silly packumentCache full:https://registry.npmmirror.com/@playwright%2ftest cache-miss
+25 http fetch GET 200 https://registry.npmmirror.com/@playwright%2ftest 695ms (cache miss)
+26 silly packumentCache full:https://registry.npmmirror.com/@playwright%2ftest set size:1704800 disposed:false
+27 silly fetch manifest babel-plugin-react-compiler@*
+28 silly packumentCache full:https://registry.npmmirror.com/babel-plugin-react-compiler cache-miss
+29 http fetch GET 200 https://registry.npmmirror.com/babel-plugin-react-compiler 368ms (cache miss)
+30 silly packumentCache full:https://registry.npmmirror.com/babel-plugin-react-compiler set size:169659 disposed:false
+31 silly fetch manifest react@^19.0.0
+32 silly packumentCache full:https://registry.npmmirror.com/react cache-miss
+33 http fetch GET 200 https://registry.npmmirror.com/react 749ms (cache miss)
+34 silly packumentCache full:https://registry.npmmirror.com/react set size:1212015 disposed:false
+35 silly fetch manifest react-dom@^19.0.0
+36 silly packumentCache full:https://registry.npmmirror.com/react-dom cache-miss
+37 http fetch GET 200 https://registry.npmmirror.com/react-dom 1401ms (cache miss)
+38 silly packumentCache full:https://registry.npmmirror.com/react-dom set size:1383274 disposed:false
+39 silly fetch manifest sass@^1.3.0
+40 silly packumentCache full:https://registry.npmmirror.com/sass cache-miss
+41 http fetch GET 200 https://registry.npmmirror.com/sass 92ms (cache miss)
+42 silly packumentCache full:https://registry.npmmirror.com/sass set size:125617 disposed:false
+43 silly placeDep ROOT next@16.2.5 OK for: pet-grooming-next@1.0.0 want: ^16.0.0
+44 silly placeDep ROOT react@19.2.6 OK for: next@16.2.5 want: ^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0
+45 silly placeDep ROOT react-dom@19.2.6 OK for: next@16.2.5 want: ^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0
+46 silly fetch manifest @next/env@16.2.5
+47 silly packumentCache full:https://registry.npmmirror.com/@next%2fenv cache-miss
+48 silly fetch manifest @swc/helpers@0.5.15
+49 silly packumentCache full:https://registry.npmmirror.com/@swc%2fhelpers cache-miss
+50 silly fetch manifest baseline-browser-mapping@^2.9.19
+51 silly packumentCache full:https://registry.npmmirror.com/baseline-browser-mapping cache-miss
+52 silly fetch manifest caniuse-lite@^1.0.30001579
+53 silly packumentCache full:https://registry.npmmirror.com/caniuse-lite cache-miss
+54 silly fetch manifest postcss@8.4.31
+55 silly packumentCache full:https://registry.npmmirror.com/postcss cache-miss
+56 silly fetch manifest styled-jsx@5.1.6
+57 silly packumentCache full:https://registry.npmmirror.com/styled-jsx cache-miss
+58 silly fetch manifest sharp@^0.34.5
+59 silly packumentCache full:https://registry.npmmirror.com/sharp cache-miss
+60 silly fetch manifest @next/swc-darwin-arm64@16.2.5
+61 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-darwin-arm64 cache-miss
+62 silly fetch manifest @next/swc-darwin-x64@16.2.5
+63 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-darwin-x64 cache-miss
+64 silly fetch manifest @next/swc-linux-arm64-gnu@16.2.5
+65 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-arm64-gnu cache-miss
+66 silly fetch manifest @next/swc-linux-arm64-musl@16.2.5
+67 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-arm64-musl cache-miss
+68 silly fetch manifest @next/swc-linux-x64-gnu@16.2.5
+69 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-x64-gnu cache-miss
+70 silly fetch manifest @next/swc-linux-x64-musl@16.2.5
+71 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-x64-musl cache-miss
+72 silly fetch manifest @next/swc-win32-arm64-msvc@16.2.5
+73 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-win32-arm64-msvc cache-miss
+74 silly fetch manifest @next/swc-win32-x64-msvc@16.2.5
+75 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-win32-x64-msvc cache-miss
+76 http fetch GET 200 https://registry.npmmirror.com/@swc%2fhelpers 220ms (cache miss)
+77 silly packumentCache full:https://registry.npmmirror.com/@swc%2fhelpers set size:106391 disposed:false
+78 silly fetch manifest scheduler@^0.27.0
+79 silly packumentCache full:https://registry.npmmirror.com/scheduler cache-miss
+80 http fetch GET 200 https://registry.npmmirror.com/postcss 377ms (cache miss)
+81 silly packumentCache full:https://registry.npmmirror.com/postcss set size:97667 disposed:false
+82 http fetch GET 200 https://registry.npmmirror.com/baseline-browser-mapping 418ms (cache miss)
+83 silly packumentCache full:https://registry.npmmirror.com/baseline-browser-mapping set size:65436 disposed:false
+84 http fetch GET 200 https://registry.npmmirror.com/styled-jsx 455ms (cache miss)
+85 silly packumentCache full:https://registry.npmmirror.com/styled-jsx set size:65585 disposed:false
+86 http fetch GET 200 https://registry.npmmirror.com/sharp 565ms (cache miss)
+87 silly packumentCache full:https://registry.npmmirror.com/sharp set size:123802 disposed:false
+88 http fetch GET 200 https://registry.npmmirror.com/caniuse-lite 677ms (cache miss)
+89 silly packumentCache full:https://registry.npmmirror.com/caniuse-lite set size:365685 disposed:false
+90 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-linux-arm64-gnu 897ms (cache miss)
+91 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-arm64-gnu set size:1106666 disposed:false
+92 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-win32-arm64-msvc 966ms (cache miss)
+93 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-win32-arm64-msvc set size:1107058 disposed:false
+94 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-linux-x64-musl 1044ms (cache miss)
+95 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-x64-musl set size:1101488 disposed:false
+96 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-darwin-x64 1647ms (cache miss)
+97 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-darwin-x64 set size:1127615 disposed:false
+98 http fetch GET 200 https://registry.npmmirror.com/scheduler 1528ms (cache miss)
+99 silly packumentCache full:https://registry.npmmirror.com/scheduler set size:1131779 disposed:false
+100 http fetch GET 200 https://registry.npmmirror.com/@next%2fenv 1913ms (cache miss)
+101 silly packumentCache full:https://registry.npmmirror.com/@next%2fenv set size:1234881 disposed:false
+102 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-linux-arm64-musl 2057ms (cache miss)
+103 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-arm64-musl set size:1106182 disposed:false
+104 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-win32-x64-msvc 2165ms (cache miss)
+105 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-win32-x64-msvc set size:1129837 disposed:false
+106 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-linux-x64-gnu 2235ms (cache miss)
+107 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-x64-gnu set size:1134350 disposed:false
+108 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-darwin-arm64 2318ms (cache miss)
+109 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-darwin-arm64 set size:1133029 disposed:false
+110 silly fetch manifest react@^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0
+111 silly packumentCache full:https://registry.npmmirror.com/react cache-miss
+112 http fetch GET 200 https://registry.npmmirror.com/react 43ms (cache hit)
+113 silly packumentCache full:https://registry.npmmirror.com/react set size:6383124 disposed:false
+114 silly placeDep ROOT @next/env@16.2.5 OK for: next@16.2.5 want: 16.2.5
+115 silly placeDep ROOT @next/swc-darwin-arm64@16.2.5 OK for: next@16.2.5 want: 16.2.5
+116 silly placeDep ROOT @next/swc-darwin-x64@16.2.5 OK for: next@16.2.5 want: 16.2.5
+117 silly placeDep ROOT @next/swc-linux-arm64-gnu@16.2.5 OK for: next@16.2.5 want: 16.2.5
+118 silly placeDep ROOT @next/swc-linux-arm64-musl@16.2.5 OK for: next@16.2.5 want: 16.2.5
+119 silly placeDep ROOT @next/swc-linux-x64-gnu@16.2.5 OK for: next@16.2.5 want: 16.2.5
+120 silly placeDep ROOT @next/swc-linux-x64-musl@16.2.5 OK for: next@16.2.5 want: 16.2.5
+121 silly placeDep ROOT @next/swc-win32-arm64-msvc@16.2.5 OK for: next@16.2.5 want: 16.2.5
+122 silly placeDep ROOT @next/swc-win32-x64-msvc@16.2.5 OK for: next@16.2.5 want: 16.2.5
+123 silly placeDep ROOT @swc/helpers@0.5.15 OK for: next@16.2.5 want: 0.5.15
+124 silly placeDep ROOT baseline-browser-mapping@2.10.27 OK for: next@16.2.5 want: ^2.9.19
+125 silly placeDep ROOT caniuse-lite@1.0.30001792 OK for: next@16.2.5 want: ^1.0.30001579
+126 silly placeDep ROOT postcss@8.4.31 OK for: next@16.2.5 want: 8.4.31
+127 silly placeDep ROOT sharp@0.34.5 OK for: next@16.2.5 want: ^0.34.5
+128 silly placeDep ROOT styled-jsx@5.1.6 OK for: next@16.2.5 want: 5.1.6
+129 silly fetch manifest tslib@^2.8.0
+130 silly packumentCache full:https://registry.npmmirror.com/tslib cache-miss
+131 silly fetch manifest nanoid@^3.3.6
+132 silly packumentCache full:https://registry.npmmirror.com/nanoid cache-miss
+133 silly fetch manifest picocolors@^1.0.0
+134 silly packumentCache full:https://registry.npmmirror.com/picocolors cache-miss
+135 silly fetch manifest source-map-js@^1.0.2
+136 silly packumentCache full:https://registry.npmmirror.com/source-map-js cache-miss
+137 silly fetch manifest @img/colour@^1.0.0
+138 silly packumentCache full:https://registry.npmmirror.com/@img%2fcolour cache-miss
+139 silly fetch manifest detect-libc@^2.1.2
+140 silly packumentCache full:https://registry.npmmirror.com/detect-libc cache-miss
+141 silly fetch manifest semver@^7.7.3
+142 silly packumentCache full:https://registry.npmmirror.com/semver cache-miss
+143 silly fetch manifest @img/sharp-darwin-arm64@0.34.5
+144 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-darwin-arm64 cache-miss
+145 silly fetch manifest @img/sharp-darwin-x64@0.34.5
+146 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-darwin-x64 cache-miss
+147 silly fetch manifest @img/sharp-libvips-darwin-arm64@1.2.4
+148 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-darwin-arm64 cache-miss
+149 silly fetch manifest @img/sharp-libvips-darwin-x64@1.2.4
+150 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-darwin-x64 cache-miss
+151 silly fetch manifest @img/sharp-libvips-linux-arm@1.2.4
+152 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-arm cache-miss
+153 silly fetch manifest @img/sharp-libvips-linux-arm64@1.2.4
+154 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-arm64 cache-miss
+155 silly fetch manifest @img/sharp-libvips-linux-ppc64@1.2.4
+156 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-ppc64 cache-miss
+157 silly fetch manifest @img/sharp-libvips-linux-riscv64@1.2.4
+158 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-riscv64 cache-miss
+159 http fetch GET 200 https://registry.npmmirror.com/picocolors 164ms (cache miss)
+160 silly packumentCache full:https://registry.npmmirror.com/picocolors set size:4040 disposed:false
+161 silly fetch manifest @img/sharp-libvips-linux-s390x@1.2.4
+162 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-s390x cache-miss
+163 http fetch GET 200 https://registry.npmmirror.com/source-map-js 199ms (cache miss)
+164 silly packumentCache full:https://registry.npmmirror.com/source-map-js set size:14399 disposed:false
+165 silly fetch manifest @img/sharp-libvips-linux-x64@1.2.4
+166 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-x64 cache-miss
+167 http fetch GET 200 https://registry.npmmirror.com/tslib 215ms (cache miss)
+168 silly packumentCache full:https://registry.npmmirror.com/tslib set size:33171 disposed:false
+169 silly fetch manifest @img/sharp-libvips-linuxmusl-arm64@1.2.4
+170 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linuxmusl-arm64 cache-miss
+171 http fetch GET 200 https://registry.npmmirror.com/@img%2fcolour 229ms (cache miss)
+172 silly packumentCache full:https://registry.npmmirror.com/@img%2fcolour set size:3036 disposed:false
+173 silly fetch manifest @img/sharp-libvips-linuxmusl-x64@1.2.4
+174 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linuxmusl-x64 cache-miss
+175 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-darwin-arm64 233ms (cache miss)
+176 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-darwin-arm64 set size:15429 disposed:false
+177 silly fetch manifest @img/sharp-linux-arm@0.34.5
+178 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-arm cache-miss
+179 http fetch GET 200 https://registry.npmmirror.com/detect-libc 243ms (cache miss)
+180 silly packumentCache full:https://registry.npmmirror.com/detect-libc set size:10958 disposed:false
+181 silly fetch manifest @img/sharp-linux-arm64@0.34.5
+182 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-arm64 cache-miss
+183 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-darwin-arm64 243ms (cache miss)
+184 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-darwin-arm64 set size:13193 disposed:false
+185 silly fetch manifest @img/sharp-linux-ppc64@0.34.5
+186 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-ppc64 cache-miss
+187 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-linux-riscv64 240ms (cache miss)
+188 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-riscv64 set size:8351 disposed:false
+189 silly fetch manifest @img/sharp-linux-riscv64@0.34.5
+190 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-riscv64 cache-miss
+191 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-linux-arm64 247ms (cache miss)
+192 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-arm64 set size:13566 disposed:false
+193 silly fetch manifest @img/sharp-linux-s390x@0.34.5
+194 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-s390x cache-miss
+195 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-darwin-x64 275ms (cache miss)
+196 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-darwin-x64 set size:15597 disposed:false
+197 silly fetch manifest @img/sharp-linux-x64@0.34.5
+198 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-x64 cache-miss
+199 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-darwin-x64 276ms (cache miss)
+200 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-darwin-x64 set size:13092 disposed:false
+201 silly fetch manifest @img/sharp-linuxmusl-arm64@0.34.5
+202 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linuxmusl-arm64 cache-miss
+203 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-linux-arm 286ms (cache miss)
+204 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-arm set size:14440 disposed:false
+205 silly fetch manifest @img/sharp-linuxmusl-x64@0.34.5
+206 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linuxmusl-x64 cache-miss
+207 http fetch GET 200 https://registry.npmmirror.com/nanoid 307ms (cache miss)
+208 silly packumentCache full:https://registry.npmmirror.com/nanoid set size:47927 disposed:false
+209 silly fetch manifest @img/sharp-wasm32@0.34.5
+210 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-wasm32 cache-miss
+211 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-linux-ppc64 304ms (cache miss)
+212 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-ppc64 set size:11199 disposed:false
+213 silly fetch manifest @img/sharp-win32-arm64@0.34.5
+214 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-win32-arm64 cache-miss
+215 http fetch GET 200 https://registry.npmmirror.com/semver 346ms (cache miss)
+216 silly packumentCache full:https://registry.npmmirror.com/semver set size:44794 disposed:false
+217 silly fetch manifest @img/sharp-win32-ia32@0.34.5
+218 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-win32-ia32 cache-miss
+219 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-linuxmusl-x64 167ms (cache miss)
+220 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linuxmusl-x64 set size:13294 disposed:false
+221 silly fetch manifest @img/sharp-win32-x64@0.34.5
+222 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-win32-x64 cache-miss
+223 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-linux-x64 209ms (cache miss)
+224 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-x64 set size:13882 disposed:false
+225 silly fetch manifest client-only@0.0.1
+226 silly packumentCache full:https://registry.npmmirror.com/client-only cache-miss
+227 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-linux-ppc64 160ms (cache miss)
+228 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-ppc64 set size:8380 disposed:false
+229 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-linux-s390x 235ms (cache miss)
+230 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-s390x set size:12969 disposed:false
+231 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-linux-arm 179ms (cache miss)
+232 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-arm set size:15392 disposed:false
+233 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-linuxmusl-arm64 209ms (cache miss)
+234 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linuxmusl-arm64 set size:13260 disposed:false
+235 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-linux-arm64 179ms (cache miss)
+236 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-arm64 set size:15389 disposed:false
+237 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-linux-s390x 171ms (cache miss)
+238 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-s390x set size:15103 disposed:false
+239 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-linuxmusl-arm64 164ms (cache miss)
+240 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linuxmusl-arm64 set size:15406 disposed:false
+241 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-win32-arm64 136ms (cache miss)
+242 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-win32-arm64 set size:8030 disposed:false
+243 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-linuxmusl-x64 163ms (cache miss)
+244 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linuxmusl-x64 set size:15500 disposed:false
+245 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-wasm32 148ms (cache miss)
+246 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-wasm32 set size:15427 disposed:false
+247 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-win32-ia32 111ms (cache miss)
+248 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-win32-ia32 set size:16284 disposed:false
+249 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-win32-x64 70ms (cache miss)
+250 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-win32-x64 set size:16172 disposed:false
+251 http fetch GET 200 https://registry.npmmirror.com/client-only 91ms (cache miss)
+252 silly packumentCache full:https://registry.npmmirror.com/client-only set size:1752 disposed:false
+253 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-linux-x64 770ms (cache miss)
+254 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-x64 set size:15452 disposed:false
+255 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-linux-riscv64 820ms (cache miss)
+256 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-riscv64 set size:4344 disposed:false
+257 silly placeDep ROOT tslib@2.8.1 OK for: @swc/helpers@0.5.15 want: ^2.8.0
+258 silly placeDep ROOT nanoid@3.3.12 OK for: postcss@8.4.31 want: ^3.3.6
+259 silly placeDep ROOT picocolors@1.1.1 OK for: postcss@8.4.31 want: ^1.0.0
+260 silly placeDep ROOT source-map-js@1.2.1 OK for: postcss@8.4.31 want: ^1.0.2
+261 silly placeDep ROOT scheduler@0.27.0 OK for: react-dom@19.2.6 want: ^0.27.0
+262 silly placeDep ROOT @img/colour@1.1.0 OK for: sharp@0.34.5 want: ^1.0.0
+263 silly placeDep ROOT @img/sharp-darwin-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+264 silly placeDep ROOT @img/sharp-darwin-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+265 silly placeDep ROOT @img/sharp-libvips-darwin-arm64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+266 silly placeDep ROOT @img/sharp-libvips-darwin-x64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+267 silly placeDep ROOT @img/sharp-libvips-linux-arm@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+268 silly placeDep ROOT @img/sharp-libvips-linux-arm64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+269 silly placeDep ROOT @img/sharp-libvips-linux-ppc64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+270 silly placeDep ROOT @img/sharp-libvips-linux-riscv64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+271 silly placeDep ROOT @img/sharp-libvips-linux-s390x@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+272 silly placeDep ROOT @img/sharp-libvips-linux-x64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+273 silly placeDep ROOT @img/sharp-libvips-linuxmusl-arm64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+274 silly placeDep ROOT @img/sharp-libvips-linuxmusl-x64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+275 silly placeDep ROOT @img/sharp-linux-arm@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+276 silly placeDep ROOT @img/sharp-linux-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+277 silly placeDep ROOT @img/sharp-linux-ppc64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+278 silly placeDep ROOT @img/sharp-linux-riscv64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+279 silly placeDep ROOT @img/sharp-linux-s390x@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+280 silly placeDep ROOT @img/sharp-linux-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+281 silly placeDep ROOT @img/sharp-linuxmusl-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+282 silly placeDep ROOT @img/sharp-linuxmusl-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+283 silly placeDep ROOT @img/sharp-wasm32@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+284 silly placeDep ROOT @img/sharp-win32-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+285 silly placeDep ROOT @img/sharp-win32-ia32@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+286 silly placeDep ROOT @img/sharp-win32-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+287 silly placeDep ROOT detect-libc@2.1.2 OK for: sharp@0.34.5 want: ^2.1.2
+288 silly placeDep ROOT semver@7.7.4 OK for: sharp@0.34.5 want: ^7.7.3
+289 silly fetch manifest @emnapi/runtime@^1.7.0
+290 silly packumentCache full:https://registry.npmmirror.com/@emnapi%2fruntime cache-miss
+291 http fetch GET 200 https://registry.npmmirror.com/@emnapi%2fruntime 69ms (cache miss)
+292 silly packumentCache full:https://registry.npmmirror.com/@emnapi%2fruntime set size:26899 disposed:false
+293 silly placeDep ROOT @emnapi/runtime@1.10.0 OK for: @img/sharp-wasm32@0.34.5 want: ^1.7.0
+294 silly placeDep ROOT client-only@0.0.1 OK for: styled-jsx@5.1.6 want: 0.0.1
+295 silly reify moves {}
+296 silly audit bulk request {
+296 silly audit   next: [ '16.2.5' ],
+296 silly audit   react: [ '19.2.6' ],
+296 silly audit   'react-dom': [ '19.2.6' ],
+296 silly audit   '@next/env': [ '16.2.5' ],
+296 silly audit   '@next/swc-darwin-arm64': [ '16.2.5' ],
+296 silly audit   '@next/swc-darwin-x64': [ '16.2.5' ],
+296 silly audit   '@next/swc-linux-arm64-gnu': [ '16.2.5' ],
+296 silly audit   '@next/swc-linux-arm64-musl': [ '16.2.5' ],
+296 silly audit   '@next/swc-linux-x64-gnu': [ '16.2.5' ],
+296 silly audit   '@next/swc-linux-x64-musl': [ '16.2.5' ],
+296 silly audit   '@next/swc-win32-arm64-msvc': [ '16.2.5' ],
+296 silly audit   '@next/swc-win32-x64-msvc': [ '16.2.5' ],
+296 silly audit   '@swc/helpers': [ '0.5.15' ],
+296 silly audit   'baseline-browser-mapping': [ '2.10.27' ],
+296 silly audit   'caniuse-lite': [ '1.0.30001792' ],
+296 silly audit   postcss: [ '8.4.31' ],
+296 silly audit   sharp: [ '0.34.5' ],
+296 silly audit   'styled-jsx': [ '5.1.6' ],
+296 silly audit   tslib: [ '2.8.1' ],
+296 silly audit   nanoid: [ '3.3.12' ],
+296 silly audit   picocolors: [ '1.1.1' ],
+296 silly audit   'source-map-js': [ '1.2.1' ],
+296 silly audit   scheduler: [ '0.27.0' ],
+296 silly audit   '@img/colour': [ '1.1.0' ],
+296 silly audit   '@img/sharp-darwin-arm64': [ '0.34.5' ],
+296 silly audit   '@img/sharp-darwin-x64': [ '0.34.5' ],
+296 silly audit   '@img/sharp-libvips-darwin-arm64': [ '1.2.4' ],
+296 silly audit   '@img/sharp-libvips-darwin-x64': [ '1.2.4' ],
+296 silly audit   '@img/sharp-libvips-linux-arm': [ '1.2.4' ],
+296 silly audit   '@img/sharp-libvips-linux-arm64': [ '1.2.4' ],
+296 silly audit   '@img/sharp-libvips-linux-ppc64': [ '1.2.4' ],
+296 silly audit   '@img/sharp-libvips-linux-riscv64': [ '1.2.4' ],
+296 silly audit   '@img/sharp-libvips-linux-s390x': [ '1.2.4' ],
+296 silly audit   '@img/sharp-libvips-linux-x64': [ '1.2.4' ],
+296 silly audit   '@img/sharp-libvips-linuxmusl-arm64': [ '1.2.4' ],
+296 silly audit   '@img/sharp-libvips-linuxmusl-x64': [ '1.2.4' ],
+296 silly audit   '@img/sharp-linux-arm': [ '0.34.5' ],
+296 silly audit   '@img/sharp-linux-arm64': [ '0.34.5' ],
+296 silly audit   '@img/sharp-linux-ppc64': [ '0.34.5' ],
+296 silly audit   '@img/sharp-linux-riscv64': [ '0.34.5' ],
+296 silly audit   '@img/sharp-linux-s390x': [ '0.34.5' ],
+296 silly audit   '@img/sharp-linux-x64': [ '0.34.5' ],
+296 silly audit   '@img/sharp-linuxmusl-arm64': [ '0.34.5' ],
+296 silly audit   '@img/sharp-linuxmusl-x64': [ '0.34.5' ],
+296 silly audit   '@img/sharp-wasm32': [ '0.34.5' ],
+296 silly audit   '@img/sharp-win32-arm64': [ '0.34.5' ],
+296 silly audit   '@img/sharp-win32-ia32': [ '0.34.5' ],
+296 silly audit   '@img/sharp-win32-x64': [ '0.34.5' ],
+296 silly audit   'detect-libc': [ '2.1.2' ],
+296 silly audit   semver: [ '7.7.4' ],
+296 silly audit   '@emnapi/runtime': [ '1.10.0' ],
+296 silly audit   'client-only': [ '0.0.1' ]
+296 silly audit }
+297 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-win32-ia32
+298 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-win32-ia32' ]
+299 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-win32-arm64
+300 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-win32-arm64' ]
+301 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-wasm32
+302 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-wasm32' ]
+303 verbose reify failed optional dependency D:\ai顾问\node_modules\@emnapi\runtime
+304 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@emnapi\\runtime' ]
+305 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-linuxmusl-x64
+306 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-linuxmusl-x64' ]
+307 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-linuxmusl-arm64
+308 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-linuxmusl-arm64' ]
+309 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-linux-x64
+310 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-linux-x64' ]
+311 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-linux-s390x
+312 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-linux-s390x' ]
+313 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-linux-riscv64
+314 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-linux-riscv64' ]
+315 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-linux-ppc64
+316 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-linux-ppc64' ]
+317 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-linux-arm64
+318 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-linux-arm64' ]
+319 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-linux-arm
+320 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-linux-arm' ]
+321 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-linuxmusl-x64
+322 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-linuxmusl-x64' ]
+323 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-linuxmusl-arm64
+324 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-linuxmusl-arm64' ]
+325 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-linux-x64
+326 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-linux-x64' ]
+327 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-linux-s390x
+328 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-linux-s390x' ]
+329 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-linux-riscv64
+330 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-linux-riscv64' ]
+331 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-linux-ppc64
+332 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-linux-ppc64' ]
+333 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-linux-arm64
+334 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-linux-arm64' ]
+335 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-linux-arm
+336 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-linux-arm' ]
+337 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-darwin-x64
+338 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-darwin-x64' ]
+339 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-libvips-darwin-arm64
+340 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-libvips-darwin-arm64' ]
+341 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-darwin-x64
+342 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-darwin-x64' ]
+343 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\sharp-darwin-arm64
+344 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\sharp-darwin-arm64' ]
+345 verbose reify failed optional dependency D:\ai顾问\node_modules\@next\swc-win32-arm64-msvc
+346 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@next\\swc-win32-arm64-msvc' ]
+347 verbose reify failed optional dependency D:\ai顾问\node_modules\@next\swc-linux-x64-musl
+348 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@next\\swc-linux-x64-musl' ]
+349 verbose reify failed optional dependency D:\ai顾问\node_modules\@next\swc-linux-x64-gnu
+350 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@next\\swc-linux-x64-gnu' ]
+351 verbose reify failed optional dependency D:\ai顾问\node_modules\@next\swc-linux-arm64-musl
+352 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@next\\swc-linux-arm64-musl' ]
+353 verbose reify failed optional dependency D:\ai顾问\node_modules\@next\swc-linux-arm64-gnu
+354 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@next\\swc-linux-arm64-gnu' ]
+355 verbose reify failed optional dependency D:\ai顾问\node_modules\@next\swc-darwin-x64
+356 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@next\\swc-darwin-x64' ]
+357 verbose reify failed optional dependency D:\ai顾问\node_modules\@next\swc-darwin-arm64
+358 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@next\\swc-darwin-arm64' ]
+359 silly tarball no local data for @emnapi/runtime@https://registry.npmmirror.com/@emnapi/runtime/-/runtime-1.10.0.tgz. Extracting by manifest.
+360 silly tarball no local data for @img/sharp-win32-x64@https://registry.npmmirror.com/@img/sharp-win32-x64/-/sharp-win32-x64-0.34.5.tgz. Extracting by manifest.
+361 silly tarball no local data for semver@https://registry.npmmirror.com/semver/-/semver-7.7.4.tgz. Extracting by manifest.
+362 silly tarball no local data for @img/colour@https://registry.npmmirror.com/@img/colour/-/colour-1.1.0.tgz. Extracting by manifest.
+363 silly tarball no local data for client-only@https://registry.npmmirror.com/client-only/-/client-only-0.0.1.tgz. Extracting by manifest.
+364 silly tarball no local data for source-map-js@https://registry.npmmirror.com/source-map-js/-/source-map-js-1.2.1.tgz. Extracting by manifest.
+365 silly tarball no local data for scheduler@https://registry.npmmirror.com/scheduler/-/scheduler-0.27.0.tgz. Extracting by manifest.
+366 silly tarball no local data for detect-libc@https://registry.npmmirror.com/detect-libc/-/detect-libc-2.1.2.tgz. Extracting by manifest.
+367 silly tarball no local data for nanoid@https://registry.npmmirror.com/nanoid/-/nanoid-3.3.12.tgz. Extracting by manifest.
+368 silly tarball no local data for sharp@https://registry.npmmirror.com/sharp/-/sharp-0.34.5.tgz. Extracting by manifest.
+369 silly tarball no local data for tslib@https://registry.npmmirror.com/tslib/-/tslib-2.8.1.tgz. Extracting by manifest.
+370 silly tarball no local data for picocolors@https://registry.npmmirror.com/picocolors/-/picocolors-1.1.1.tgz. Extracting by manifest.
+371 silly tarball no local data for postcss@https://registry.npmmirror.com/postcss/-/postcss-8.4.31.tgz. Extracting by manifest.
+372 silly tarball no local data for styled-jsx@https://registry.npmmirror.com/styled-jsx/-/styled-jsx-5.1.6.tgz. Extracting by manifest.
+373 silly tarball no local data for baseline-browser-mapping@https://registry.npmmirror.com/baseline-browser-mapping/-/baseline-browser-mapping-2.10.27.tgz. Extracting by manifest.
+374 silly tarball no local data for @swc/helpers@https://registry.npmmirror.com/@swc/helpers/-/helpers-0.5.15.tgz. Extracting by manifest.
+375 silly tarball no local data for react@https://registry.npmmirror.com/react/-/react-19.2.6.tgz. Extracting by manifest.
+376 silly tarball no local data for caniuse-lite@https://registry.npmmirror.com/caniuse-lite/-/caniuse-lite-1.0.30001792.tgz. Extracting by manifest.
+377 silly tarball no local data for next@https://registry.npmmirror.com/next/-/next-16.2.5.tgz. Extracting by manifest.
+378 silly tarball no local data for react-dom@https://registry.npmmirror.com/react-dom/-/react-dom-19.2.6.tgz. Extracting by manifest.
+379 silly tarball no local data for @next/env@https://registry.npmmirror.com/@next/env/-/env-16.2.5.tgz. Extracting by manifest.
+380 silly tarball no local data for @next/swc-win32-x64-msvc@https://registry.npmmirror.com/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-16.2.5.tgz. Extracting by manifest.
+381 http fetch POST 404 https://registry.npmmirror.com/-/npm/v1/security/advisories/bulk 94ms
+382 silly audit bulk request failed [object Object]
+383 http fetch POST 404 https://registry.npmmirror.com/-/npm/v1/security/audits/quick 56ms
+384 verbose audit error HttpErrorGeneral: 404 Not Found - POST https://registry.npmmirror.com/-/npm/v1/security/audits/quick - [NOT_IMPLEMENTED] /-/npm/v1/security/* not implemented yet
+384 verbose audit error     at D:\develop\nvm\v20.20.2\node_modules\npm\node_modules\npm-registry-fetch\lib\check-response.js:95:15
+384 verbose audit error     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+384 verbose audit error     at async [getReport] (D:\develop\nvm\v20.20.2\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:336:21)
+384 verbose audit error     at async AuditReport.run (D:\develop\nvm\v20.20.2\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:106:19) {
+384 verbose audit error   headers: [Object: null prototype] {
+384 verbose audit error     server: [ 'Tengine' ],
+384 verbose audit error     date: [ 'Thu, 07 May 2026 15:06:44 GMT' ],
+384 verbose audit error     'content-type': [ 'application/json' ],
+384 verbose audit error     'transfer-encoding': [ 'chunked' ],
+384 verbose audit error     connection: [ 'keep-alive' ],
+384 verbose audit error     'strict-transport-security': [ 'max-age=5184000' ],
+384 verbose audit error     via: [ 'kunlun2.cn496[,404666]' ],
+384 verbose audit error     'timing-allow-origin': [ '*' ],
+384 verbose audit error     eagleid: [ '6f20822017781664043804148e' ],
+384 verbose audit error     'x-fetch-attempts': [ '1' ]
+384 verbose audit error   },
+384 verbose audit error   statusCode: 404,
+384 verbose audit error   code: 'E404',
+384 verbose audit error   method: 'POST',
+384 verbose audit error   uri: 'https://registry.npmmirror.com/-/npm/v1/security/audits/quick',
+384 verbose audit error   body: {
+384 verbose audit error     error: '[NOT_IMPLEMENTED] /-/npm/v1/security/* not implemented yet'
+384 verbose audit error   },
+384 verbose audit error   pkgid: undefined
+384 verbose audit error }
+385 silly audit error [object Object]
+386 silly audit report null
+387 http fetch GET 200 https://cdn.npmmirror.com/packages/client-only/0.0.1/client-only-0.0.1.tgz 572ms (cache miss)
+388 http fetch GET 200 https://cdn.npmmirror.com/packages/%40next/env/16.2.5/env-16.2.5.tgz 574ms (cache miss)
+389 http fetch GET 200 https://cdn.npmmirror.com/packages/%40img/colour/1.1.0/colour-1.1.0.tgz 644ms (cache miss)
+390 http fetch GET 200 https://cdn.npmmirror.com/packages/picocolors/1.1.1/picocolors-1.1.1.tgz 632ms (cache miss)
+391 http fetch GET 200 https://cdn.npmmirror.com/packages/detect-libc/2.1.2/detect-libc-2.1.2.tgz 655ms (cache miss)
+392 http fetch GET 200 https://cdn.npmmirror.com/packages/tslib/2.8.1/tslib-2.8.1.tgz 749ms (cache miss)
+393 http fetch GET 200 https://cdn.npmmirror.com/packages/scheduler/0.27.0/scheduler-0.27.0.tgz 767ms (cache miss)
+394 http fetch GET 200 https://cdn.npmmirror.com/packages/baseline-browser-mapping/2.10.27/baseline-browser-mapping-2.10.27.tgz 759ms (cache miss)
+395 http fetch GET 200 https://cdn.npmmirror.com/packages/source-map-js/1.2.1/source-map-js-1.2.1.tgz 823ms (cache miss)
+396 http fetch GET 200 https://cdn.npmmirror.com/packages/%40emnapi/runtime/1.10.0/runtime-1.10.0.tgz 898ms (cache miss)
+397 http fetch GET 200 https://cdn.npmmirror.com/packages/nanoid/3.3.12/nanoid-3.3.12.tgz 908ms (cache miss)
+398 http fetch GET 200 https://cdn.npmmirror.com/packages/react/19.2.6/react-19.2.6.tgz 916ms (cache miss)
+399 http fetch GET 200 https://cdn.npmmirror.com/packages/styled-jsx/5.1.6/styled-jsx-5.1.6.tgz 991ms (cache miss)
+400 http fetch GET 200 https://cdn.npmmirror.com/packages/sharp/0.34.5/sharp-0.34.5.tgz 1052ms (cache miss)
+401 http fetch GET 200 https://cdn.npmmirror.com/packages/semver/7.7.4/semver-7.7.4.tgz 1120ms (cache miss)
+402 http fetch GET 200 https://cdn.npmmirror.com/packages/postcss/8.4.31/postcss-8.4.31.tgz 1140ms (cache miss)
+403 http fetch GET 200 https://cdn.npmmirror.com/packages/react-dom/19.2.6/react-dom-19.2.6.tgz 1744ms (cache miss)
+404 http fetch GET 200 https://cdn.npmmirror.com/packages/%40img/sharp-win32-x64/0.34.5/sharp-win32-x64-0.34.5.tgz 2185ms (cache miss)
+405 http fetch GET 200 https://cdn.npmmirror.com/packages/%40swc/helpers/0.5.15/helpers-0.5.15.tgz 2904ms (cache miss)
+406 http fetch GET 200 https://cdn.npmmirror.com/packages/caniuse-lite/1.0.30001792/caniuse-lite-1.0.30001792.tgz 4317ms (cache miss)
+407 http fetch GET 200 https://cdn.npmmirror.com/packages/%40next/swc-win32-x64-msvc/16.2.5/swc-win32-x64-msvc-16.2.5.tgz 6208ms (cache miss)
+408 http fetch GET 200 https://cdn.npmmirror.com/packages/next/16.2.5/next-16.2.5.tgz 25758ms (cache miss)
+409 info run sharp@0.34.5 install node_modules/sharp node install/check.js || npm run build
+410 info run sharp@0.34.5 install { code: 'EPERM', signal: undefined }
+411 verbose reify failed optional dependency D:\ai顾问\node_modules\sharp
+412 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\sharp' ]
+413 verbose reify failed optional dependency D:\ai顾问\node_modules\@img\colour
+414 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\@img\\colour' ]
+415 verbose reify failed optional dependency D:\ai顾问\node_modules\detect-libc
+416 silly reify mark deleted [ 'D:\\ai顾问\\node_modules\\detect-libc' ]
+417 verbose reify failed optional dependency D:\ai顾问\node_modules\semver
+418 silly reify mark deleted [
+418 silly reify   'D:\\ai顾问\\node_modules\\semver',
+418 silly reify   'D:\\ai顾问\\node_modules\\.bin\\semver',
+418 silly reify   'D:\\ai顾问\\node_modules\\.bin\\semver.cmd',
+418 silly reify   'D:\\ai顾问\\node_modules\\.bin\\semver.ps1'
+418 silly reify ]
+419 silly ADD node_modules/client-only
+420 silly ADD
+421 silly ADD
+422 silly ADD
+423 silly ADD node_modules/@img/sharp-win32-x64
+424 silly ADD
+425 silly ADD
+426 silly ADD
+427 silly ADD
+428 silly ADD
+429 silly ADD
+430 silly ADD
+431 silly ADD
+432 silly ADD
+433 silly ADD
+434 silly ADD
+435 silly ADD
+436 silly ADD
+437 silly ADD
+438 silly ADD
+439 silly ADD
+440 silly ADD
+441 silly ADD
+442 silly ADD
+443 silly ADD
+444 silly ADD
+445 silly ADD
+446 silly ADD
+447 silly ADD
+448 silly ADD node_modules/scheduler
+449 silly ADD node_modules/source-map-js
+450 silly ADD node_modules/picocolors
+451 silly ADD node_modules/nanoid
+452 silly ADD node_modules/tslib
+453 silly ADD node_modules/styled-jsx
+454 silly ADD
+455 silly ADD node_modules/postcss
+456 silly ADD node_modules/caniuse-lite
+457 silly ADD node_modules/baseline-browser-mapping
+458 silly ADD node_modules/@swc/helpers
+459 silly ADD node_modules/@next/swc-win32-x64-msvc
+460 silly ADD
+461 silly ADD
+462 silly ADD
+463 silly ADD
+464 silly ADD
+465 silly ADD
+466 silly ADD
+467 silly ADD node_modules/@next/env
+468 silly ADD node_modules/react-dom
+469 silly ADD node_modules/react
+470 silly ADD node_modules/next
+471 verbose cwd D:\ai顾问
+472 verbose os Windows_NT 10.0.26200
+473 verbose node v20.20.2
+474 verbose npm  v10.8.2
+475 notice
+475 notice New major version of npm available! 10.8.2 -> 11.14.0
+475 notice Changelog: https://github.com/npm/cli/releases/tag/v11.14.0
+475 notice To update run: npm install -g npm@11.14.0
+475 notice  { force: true, [Symbol(proc-log.meta)]: true }
+476 verbose exit 0
+477 info ok

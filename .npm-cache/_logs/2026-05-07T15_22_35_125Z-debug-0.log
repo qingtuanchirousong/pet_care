@@ -1,0 +1,73 @@
+0 verbose cli D:\develop\nodejs\node.exe D:\develop\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v20.20.2
+3 silly config load:file:D:\develop\nvm\v20.20.2\node_modules\npm\npmrc
+4 silly config load:file:D:\ai顾问\.npmrc
+5 silly config load:file:C:\Users\Administrator\.npmrc
+6 silly config load:file:D:\Program Files\nodejs\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".\\.npm-cache"
+9 verbose logfile logs-max:10 dir:D:\ai顾问\.npm-cache\_logs\2026-05-07T15_22_35_125Z-
+10 verbose logfile D:\ai顾问\.npm-cache\_logs\2026-05-07T15_22_35_125Z-debug-0.log
+11 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly fetch manifest next@^15.5.0
+15 silly packumentCache full:https://registry.npmmirror.com/next cache-miss
+16 http fetch GET 200 https://registry.npmmirror.com/next 336ms (cache revalidated)
+17 silly packumentCache full:https://registry.npmmirror.com/next set size:29372692 disposed:false
+18 silly fetch manifest @opentelemetry/api@^1.1.0
+19 silly packumentCache full:https://registry.npmmirror.com/@opentelemetry%2fapi cache-miss
+20 http fetch GET 200 https://registry.npmmirror.com/@opentelemetry%2fapi 69ms (cache revalidated)
+21 silly packumentCache full:https://registry.npmmirror.com/@opentelemetry%2fapi set size:222554 disposed:false
+22 silly fetch manifest @playwright/test@^1.51.1
+23 silly packumentCache full:https://registry.npmmirror.com/@playwright%2ftest cache-miss
+24 http fetch GET 200 https://registry.npmmirror.com/@playwright%2ftest 78ms (cache revalidated)
+25 silly packumentCache full:https://registry.npmmirror.com/@playwright%2ftest set size:9009863 disposed:false
+26 silly fetch manifest babel-plugin-react-compiler@*
+27 silly packumentCache full:https://registry.npmmirror.com/babel-plugin-react-compiler cache-miss
+28 http fetch GET 200 https://registry.npmmirror.com/babel-plugin-react-compiler 112ms (cache revalidated)
+29 silly packumentCache full:https://registry.npmmirror.com/babel-plugin-react-compiler set size:1405089 disposed:false
+30 silly fetch manifest react@^19.0.0
+31 silly packumentCache full:https://registry.npmmirror.com/react cache-miss
+32 http fetch GET 200 https://registry.npmmirror.com/react 64ms (cache revalidated)
+33 silly packumentCache full:https://registry.npmmirror.com/react set size:6383124 disposed:false
+34 silly fetch manifest react-dom@^19.0.0
+35 silly packumentCache full:https://registry.npmmirror.com/react-dom cache-miss
+36 http fetch GET 200 https://registry.npmmirror.com/react-dom 75ms (cache revalidated)
+37 silly packumentCache full:https://registry.npmmirror.com/react-dom set size:8573744 disposed:false
+38 silly fetch manifest sass@^1.3.0
+39 silly packumentCache full:https://registry.npmmirror.com/sass cache-miss
+40 http fetch GET 200 https://registry.npmmirror.com/sass 38ms (cache revalidated)
+41 silly packumentCache full:https://registry.npmmirror.com/sass set size:600925 disposed:false
+42 silly placeDep ROOT next@15.5.16 REPLACE for: pet-grooming-next@1.0.0 want: ^15.5.0
+43 silly fetch manifest @next/env@15.5.16
+44 silly packumentCache full:https://registry.npmmirror.com/@next%2fenv cache-miss
+45 silly fetch manifest @next/swc-darwin-arm64@15.5.16
+46 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-darwin-arm64 cache-miss
+47 silly fetch manifest @next/swc-darwin-x64@15.5.16
+48 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-darwin-x64 cache-miss
+49 silly fetch manifest @next/swc-linux-arm64-gnu@15.5.16
+50 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-arm64-gnu cache-miss
+51 silly fetch manifest @next/swc-linux-arm64-musl@15.5.16
+52 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-arm64-musl cache-miss
+53 silly fetch manifest @next/swc-linux-x64-gnu@15.5.16
+54 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-x64-gnu cache-miss
+55 silly fetch manifest @next/swc-linux-x64-musl@15.5.16
+56 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-x64-musl cache-miss
+57 silly fetch manifest @next/swc-win32-arm64-msvc@15.5.16
+58 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-win32-arm64-msvc cache-miss
+59 silly fetch manifest @next/swc-win32-x64-msvc@15.5.16
+60 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-win32-x64-msvc cache-miss
+61 http fetch GET 200 https://registry.npmmirror.com/@next%2fenv 128ms (cache revalidated)
+62 silly packumentCache full:https://registry.npmmirror.com/@next%2fenv set size:7115362 disposed:false
+63 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-darwin-x64 228ms (cache revalidated)
+64 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-darwin-x64 set size:5370708 disposed:false
+65 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-linux-arm64-gnu 305ms (cache revalidated)
+66 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-arm64-gnu set size:5341509 disposed:false
+67 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-linux-arm64-musl 359ms (cache revalidated)
+68 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-arm64-musl set size:5357416 disposed:false
+69 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-linux-x64-musl 400ms (cache revalidated)
+70 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-x64-musl set size:5298793 disposed:false
+71 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-linux-x64-gnu 455ms (cache revalidated)
+72 silly packumentCache full:https://registry.npmmirror.com/@next%2fswc-linux-x64-gnu set size:5474040 disposed:false
