@@ -1,316 +1,360 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 
-const heroImage =
-  "https://cdn.pixabay.com/photo/2021/12/26/12/09/grooming-6894992_1280.jpg";
-const nailImage =
-  "https://cdn.pixabay.com/photo/2022/01/09/19/53/nail-clipping-6926857_640.jpg";
+const storageKey = "wordMemoryAssistantState";
 
-const services = [
-  {
-    icon: "洗",
-    title: "基础洗护",
-    text: "温和沐浴、吹干拉毛、脚底毛与腹底毛清理，适合日常护理。",
-    price: "¥88 起",
+const decks = {
+  cet4: {
+    label: "CET-4 高频词",
+    words: [
+      ["abandon", "/əˈbændən/", "放弃；抛弃", "Never abandon your plan just because it is difficult."],
+      ["benefit", "/ˈbenɪfɪt/", "益处；有益于", "Daily reading can benefit your vocabulary."],
+      ["challenge", "/ˈtʃælɪndʒ/", "挑战；质疑", "Learning a language is a long but rewarding challenge."],
+      ["decrease", "/dɪˈkriːs/", "减少；降低", "The number of mistakes will decrease with practice."],
+      ["efficient", "/ɪˈfɪʃnt/", "高效的", "A clear plan makes your study more efficient."],
+      ["frequent", "/ˈfriːkwənt/", "频繁的；经常的", "Frequent review helps memory become stable."],
+      ["graduate", "/ˈɡrædʒuət/", "毕业生；毕业", "She will graduate from university next summer."],
+      ["hesitate", "/ˈhezɪteɪt/", "犹豫", "Do not hesitate to ask questions."],
+      ["improve", "/ɪmˈpruːv/", "改善；提高", "You can improve your English step by step."],
+      ["journey", "/ˈdʒɜːrni/", "旅程；过程", "Vocabulary learning is a journey, not a race."],
+      ["knowledge", "/ˈnɑːlɪdʒ/", "知识", "Reading expands your knowledge of the world."],
+      ["maintain", "/meɪnˈteɪn/", "保持；维护", "Maintain a regular review habit."],
+      ["necessary", "/ˈnesəseri/", "必要的", "Sleep is necessary for good memory."],
+      ["opportunity", "/ˌɑːpərˈtuːnəti/", "机会", "Every mistake is an opportunity to learn."],
+      ["patient", "/ˈpeɪʃnt/", "有耐心的；病人", "Be patient with yourself when you learn."],
+      ["quality", "/ˈkwɑːləti/", "质量；品质", "Quality is more important than speed."],
+      ["recognize", "/ˈrekəɡnaɪz/", "认出；识别", "Can you recognize this word in a sentence?"],
+      ["specific", "/spəˈsɪfɪk/", "具体的；特定的", "Set a specific goal for today's review."],
+      ["translate", "/trænsˈleɪt/", "翻译", "Try to translate the sentence naturally."],
+      ["valuable", "/ˈvæljuəbl/", "有价值的", "Your time is valuable, so review wisely."],
+      ["accurate", "/ˈækjərət/", "准确的", "Accurate pronunciation takes careful listening."],
+      ["curious", "/ˈkjʊriəs/", "好奇的", "A curious learner remembers more."],
+      ["method", "/ˈmeθəd/", "方法", "Find a method that fits your routine."],
+      ["review", "/rɪˈvjuː/", "复习；回顾", "Review new words before you forget them."],
+    ],
   },
-  {
-    icon: "剪",
-    title: "精修造型",
-    text: "按犬种和生活习惯设计造型，包含局部打薄与轮廓修剪。",
-    price: "¥168 起",
+  business: {
+    label: "商务英语",
+    words: [
+      ["agenda", "/əˈdʒendə/", "议程", "Please send the meeting agenda in advance."],
+      ["budget", "/ˈbʌdʒɪt/", "预算", "The project must stay within the budget."],
+      ["client", "/ˈklaɪənt/", "客户", "The client approved the final proposal."],
+      ["deadline", "/ˈdedlaɪn/", "截止日期", "We need to meet the deadline this Friday."],
+      ["invoice", "/ˈɪnvɔɪs/", "发票", "The finance team issued the invoice."],
+      ["negotiate", "/nɪˈɡoʊʃieɪt/", "谈判；协商", "They will negotiate the contract terms."],
+      ["proposal", "/prəˈpoʊzl/", "提案", "Her proposal was clear and practical."],
+      ["revenue", "/ˈrevənuː/", "收入", "Online sales increased company revenue."],
+    ],
   },
-  {
-    icon: "护",
-    title: "皮毛 SPA",
-    text: "毛结评估、深层润毛、皮肤舒缓护理，让毛发更蓬松顺滑。",
-    price: "¥128 起",
+  travel: {
+    label: "旅行常用",
+    words: [
+      ["airport", "/ˈerpɔːrt/", "机场", "The airport is thirty minutes away."],
+      ["baggage", "/ˈbæɡɪdʒ/", "行李", "Where can I collect my baggage?"],
+      ["booking", "/ˈbʊkɪŋ/", "预订", "I have a booking under the name Li."],
+      ["customs", "/ˈkʌstəmz/", "海关", "We passed through customs quickly."],
+      ["direction", "/dəˈrekʃn/", "方向；指路", "Could you give me directions to the station?"],
+      ["passport", "/ˈpæspɔːrt/", "护照", "Please show your passport at the counter."],
+      ["receipt", "/rɪˈsiːt/", "收据", "Can I have a receipt, please?"],
+      ["transfer", "/trænsˈfɜːr/", "换乘；转移", "You need to transfer at the next stop."],
+    ],
   },
-  {
-    icon: "净",
-    title: "基础护理",
-    text: "指甲修剪、耳道清洁、肛门腺护理、口腔清新可单独加购。",
-    price: "¥39 起",
-  },
-];
+};
 
-const benefits = [
-  {
-    title: "一宠一消毒：",
-    text: "浴缸、梳具、毛巾按宠物独立更换和消毒。",
-  },
-  {
-    title: "低噪烘干：",
-    text: "敏感宠物可分段吹干，中途休息不强迫。",
-  },
-  {
-    title: "透明记录：",
-    text: "护理完成后发送照片和注意事项，毛结、皮肤泛红会及时说明。",
-  },
-  {
-    title: "猫咪专场：",
-    text: "每周二、四上午开放猫咪安静时段。",
-  },
-];
+const initialState = {
+  deck: "cet4",
+  index: 0,
+  revealed: false,
+  known: {},
+  unknown: {},
+  favorites: [],
+};
 
-const packages = [
-  {
-    title: "清爽基础包",
-    price: "¥88",
-    text: "适合短毛和定期护理宠物，约 60-90 分钟。",
-    tags: ["沐浴", "吹干", "脚底毛"],
-  },
-  {
-    title: "蓬松造型包",
-    price: "¥188",
-    text: "洗护加造型修剪，适合贵宾、比熊、博美等长毛犬。",
-    tags: ["润毛", "精修", "拍照反馈"],
-    featured: true,
-  },
-  {
-    title: "皮毛舒缓包",
-    price: "¥228",
-    text: "适合换季掉毛、毛躁打结、皮肤敏感的小朋友。",
-    tags: ["深层梳毛", "SPA", "护理建议"],
-  },
-];
+function loadState() {
+  if (typeof window === "undefined") return initialState;
+  try {
+    const saved = localStorage.getItem(storageKey);
+    return saved ? { ...initialState, ...JSON.parse(saved) } : initialState;
+  } catch {
+    return initialState;
+  }
+}
 
 export default function HomePage() {
-  const [note, setNote] = useState("");
+  const [study, setStudy] = useState(loadState);
+  const [quizActive, setQuizActive] = useState(false);
+  const [quizOptions, setQuizOptions] = useState([]);
+  const [selectedAnswer, setSelectedAnswer] = useState("");
 
-  function handleSubmit(event) {
-    event.preventDefault();
-    const data = new FormData(event.currentTarget);
-    const petType = data.get("petType");
-    const service = data.get("service");
-    const phone = data.get("phone");
+  const deck = decks[study.deck] ?? decks.cet4;
+  const words = deck.words;
+  const index = Math.min(study.index, words.length - 1);
+  const current = words[index];
+  const currentId = `${study.deck}:${current[0]}`;
+  const learnedCount = useMemo(
+    () => new Set([...Object.keys(study.known), ...Object.keys(study.unknown)]).size,
+    [study.known, study.unknown],
+  );
 
-    setNote(`已收到 ${petType} 的${service}预约，我们会通过 ${phone} 确认时间。`);
-    event.currentTarget.reset();
+  useEffect(() => {
+    localStorage.setItem(storageKey, JSON.stringify(study));
+  }, [study]);
+
+  function resetQuiz() {
+    setQuizActive(false);
+    setSelectedAnswer("");
   }
 
+  function nextWord(nextState) {
+    const nextWords = decks[nextState.deck].words;
+    return {
+      ...nextState,
+      index: (nextState.index + 1) % nextWords.length,
+      revealed: false,
+    };
+  }
+
+  function mark(kind) {
+    setStudy((draft) => {
+      const known = { ...draft.known };
+      const unknown = { ...draft.unknown };
+      const id = `${draft.deck}:${decks[draft.deck].words[draft.index][0]}`;
+
+      if (kind === "known") {
+        known[id] = true;
+        delete unknown[id];
+      } else {
+        unknown[id] = true;
+        delete known[id];
+      }
+
+      return nextWord({ ...draft, known, unknown });
+    });
+    resetQuiz();
+  }
+
+  function startQuiz() {
+    const pool = Object.values(decks).flatMap((item) => item.words);
+    const wrong = pool
+      .filter((item) => item[2] !== current[2])
+      .sort(() => Math.random() - 0.5)
+      .slice(0, 3)
+      .map((item) => item[2]);
+
+    setQuizOptions([...wrong, current[2]].sort(() => Math.random() - 0.5));
+    setSelectedAnswer("");
+    setQuizActive(true);
+  }
+
+  function toggleFavorite() {
+    setStudy((draft) => {
+      const id = `${draft.deck}:${decks[draft.deck].words[draft.index][0]}`;
+      const favorites = draft.favorites.includes(id)
+        ? draft.favorites.filter((item) => item !== id)
+        : [...draft.favorites, id];
+      return { ...draft, favorites };
+    });
+  }
+
+  function resetProgress() {
+    if (!window.confirm("确定清空学习进度和生词本吗？")) return;
+    localStorage.removeItem(storageKey);
+    setStudy(initialState);
+    resetQuiz();
+  }
+
+  function changeDeck(nextDeck) {
+    setStudy((draft) => ({
+      ...draft,
+      deck: nextDeck,
+      index: 0,
+      revealed: false,
+    }));
+    resetQuiz();
+  }
+
+  function searchWord(keyword) {
+    const query = keyword.trim().toLowerCase();
+    if (!query) return;
+
+    const found = words.findIndex(
+      (item) => item[0].toLowerCase().includes(query) || item[2].includes(query),
+    );
+
+    if (found >= 0) {
+      setStudy((draft) => ({ ...draft, index: found, revealed: true }));
+      resetQuiz();
+    }
+  }
+
+  const favorites = study.favorites
+    .map((id) => {
+      const [deckKey, word] = id.split(":");
+      return decks[deckKey]?.words.find((item) => item[0] === word);
+    })
+    .filter(Boolean);
+
   return (
-    <>
-      <header className="site-header">
-        <a className="brand" href="#top" aria-label="泡泡爪印首页">
-          <span className="brand-mark">P</span>
-          <span>泡泡爪印</span>
-        </a>
-        <nav className="nav" aria-label="主导航">
-          <a href="#services">服务</a>
-          <a href="#experience">护理体验</a>
-          <a href="#packages">套餐</a>
-          <a href="#visit">到店</a>
-        </nav>
-        <a className="header-phone" href="tel:021-6688-1024">
-          021-6688-1024
-        </a>
+    <div className="app-shell">
+      <header className="app-header">
+        <div className="topbar">
+          <div className="brand">
+            <span className="brand-mark">A</span>
+            <span>英语单词记忆助手</span>
+          </div>
+          <div className="top-actions">
+            <button
+              className="btn"
+              type="button"
+              onClick={() => {
+                setStudy((draft) => ({
+                  ...draft,
+                  index: Math.floor(Math.random() * decks[draft.deck].words.length),
+                  revealed: false,
+                }));
+                resetQuiz();
+              }}
+            >
+              随机复习
+            </button>
+            <button className="btn danger" type="button" onClick={resetProgress}>
+              重置进度
+            </button>
+          </div>
+        </div>
       </header>
 
-      <main id="top">
-        <section className="hero" aria-label="泡泡爪印宠物洗护店">
-          <div className="hero-inner">
-            <div>
-              <p className="eyebrow">小型犬 · 猫咪 · 长毛护理 · 皮毛 SPA</p>
-              <h1>泡泡爪印宠物洗护店</h1>
-              <p className="hero-copy">
-                预约制洗护空间，一宠一席，低噪烘干。我们把洗澡、梳毛、修剪和基础护理做得安静、干净，也让敏感小朋友少一点紧张。
-              </p>
-              <div className="hero-actions">
-                <a className="button button-primary" href="#booking">
-                  立即预约
-                </a>
-                <a className="button button-secondary" href="#packages">
-                  查看套餐
-                </a>
-              </div>
-            </div>
-
-            <form className="booking-panel" id="booking" onSubmit={handleSubmit}>
-              <h2>快速预约</h2>
-              <div className="booking-grid">
-                <label>
-                  宠物类型
-                  <select name="petType" required defaultValue="">
-                    <option value="">请选择</option>
-                    <option>小型犬</option>
-                    <option>中大型犬</option>
-                    <option>猫咪</option>
-                  </select>
-                </label>
-                <label>
-                  预约项目
-                  <select name="service" required defaultValue="">
-                    <option value="">请选择</option>
-                    <option>基础洗护</option>
-                    <option>精修造型</option>
-                    <option>皮毛 SPA</option>
-                    <option>指甲耳道护理</option>
-                  </select>
-                </label>
-                <label>
-                  到店时间
-                  <input type="datetime-local" name="time" required />
-                </label>
-                <label>
-                  联系电话
-                  <input type="tel" name="phone" placeholder="请输入手机号" required />
-                </label>
-                <button className="button button-primary" type="submit">
-                  提交预约
-                </button>
-              </div>
-              <p className="form-note" aria-live="polite">
-                {note}
-              </p>
-            </form>
-          </div>
-        </section>
-
-        <section className="services" id="services">
-          <div className="section-inner">
-            <div className="section-heading">
-              <h2>常用洗护服务</h2>
-              <p>从基础清洁到赛级梳毛，按毛量、体型和敏感程度安排护理节奏。</p>
-            </div>
-            <div className="service-grid">
-              {services.map((service) => (
-                <article className="service-card" key={service.title}>
-                  <div className="service-icon">{service.icon}</div>
-                  <h3>{service.title}</h3>
-                  <p>{service.text}</p>
-                  <div className="price">{service.price}</div>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section id="experience">
-          <div className="section-inner experience-layout">
-            <div className="image-stack">
-              <img src={heroImage} alt="宠物美容师为小狗修剪毛发" />
-              <img src={nailImage} alt="宠物指甲修剪护理" />
+      <main className="app-main">
+        <section className="hero">
+          <article className="study-card">
+            <div className="meta-row">
+              <span>{deck.label}</span>
+              <span>
+                {index + 1} / {words.length}
+              </span>
             </div>
             <div>
-              <div className="section-heading">
-                <h2>让宠物安心，比洗得快更重要</h2>
-              </div>
-              <p>
-                店内采用预约分流，不让宠物长时间排队等待。洗护前会先检查皮肤、毛结、耳道和指甲状态，再给出适合的护理方案。
-              </p>
-              <ul className="check-list">
-                {benefits.map((benefit) => (
-                  <li key={benefit.title}>
-                    <span>✓</span>
-                    <div>
-                      <strong>{benefit.title}</strong>
-                      {benefit.text}
-                    </div>
-                  </li>
-                ))}
-              </ul>
+              <h1 className="word">{current[0]}</h1>
+              <p className="phonetic">{current[1]}</p>
             </div>
-          </div>
+            <div className="meaning">{study.revealed ? current[2] : "点击“显示释义”开始背诵"}</div>
+            <p className="example">
+              {study.revealed ? (
+                <>
+                  <strong>例句：</strong>
+                  {current[3]}
+                </>
+              ) : (
+                "先看英文单词，回忆中文含义，再展开答案。"
+              )}
+            </p>
+            <div className="progress" aria-label="学习进度">
+              <span style={{ width: `${Math.round(((index + 1) / words.length) * 100)}%` }} />
+            </div>
+            <div className="card-actions">
+              <button
+                className="btn primary"
+                type="button"
+                onClick={() => setStudy((draft) => ({ ...draft, revealed: !draft.revealed }))}
+              >
+                显示释义
+              </button>
+              <button className="btn known" type="button" onClick={() => mark("known")}>
+                认识
+              </button>
+              <button className="btn unknown" type="button" onClick={() => mark("unknown")}>
+                不认识
+              </button>
+              <button className="btn" type="button" onClick={toggleFavorite}>
+                {study.favorites.includes(currentId) ? "已在生词本" : "加入生词"}
+              </button>
+            </div>
+          </article>
+
+          <section className={`quiz-box${quizActive ? " active" : ""}`}>
+            <h2>小测验</h2>
+            <p className="hint">“{current[0]}” 的正确释义是？</p>
+            <div className="options">
+              {quizOptions.map((option) => {
+                const answered = Boolean(selectedAnswer);
+                const className = [
+                  "option",
+                  answered && option === current[2] ? "correct" : "",
+                  answered && selectedAnswer === option && option !== current[2] ? "wrong" : "",
+                ]
+                  .filter(Boolean)
+                  .join(" ");
+
+                return (
+                  <button
+                    className={className}
+                    disabled={answered}
+                    key={option}
+                    type="button"
+                    onClick={() => setSelectedAnswer(option)}
+                  >
+                    {option}
+                  </button>
+                );
+              })}
+            </div>
+          </section>
         </section>
 
-        <section className="packages" id="packages">
-          <div className="section-inner">
-            <div className="section-heading">
-              <h2>人气套餐</h2>
-              <p>价格会根据体型、毛量、毛结程度微调，到店前可先拍照咨询。</p>
+        <aside className="panel">
+          <h2>今日状态</h2>
+          <div className="stats">
+            <div className="stat">
+              <strong>{learnedCount}</strong>
+              <span>已学</span>
             </div>
-            <div className="package-grid">
-              {packages.map((item) => (
-                <article
-                  className={`package-card${item.featured ? " featured" : ""}`}
-                  key={item.title}
-                >
-                  <h3>{item.title}</h3>
-                  <strong>{item.price}</strong>
-                  <p>{item.text}</p>
-                  <div className="tag-row">
-                    {item.tags.map((tag) => (
-                      <span className="tag" key={tag}>
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                </article>
-              ))}
+            <div className="stat">
+              <strong>{Object.keys(study.known).length}</strong>
+              <span>认识</span>
+            </div>
+            <div className="stat">
+              <strong>{Object.keys(study.unknown).length}</strong>
+              <span>待复习</span>
             </div>
           </div>
-        </section>
 
-        <section className="visit" id="visit">
-          <div className="section-inner">
-            <div className="section-heading">
-              <h2>门店信息</h2>
-              <p>建议提前 1 天预约，周末高峰可提前 2-3 天锁定时段。</p>
-            </div>
-            <div className="visit-layout">
-              <div className="map-card" aria-label="门店位置示意">
-                <div className="map-lines" />
-                <div className="map-pin">
-                  <h3>泡泡爪印宠物洗护店</h3>
-                  <p>上海市静安区新闸路 1688 号 1 层</p>
-                  <p>近 2 号线静安寺站，门口可短暂停车。</p>
+          <div className="controls">
+            <label>
+              单词本
+              <select value={study.deck} onChange={(event) => changeDeck(event.target.value)}>
+                <option value="cet4">CET-4 高频词</option>
+                <option value="business">商务英语</option>
+                <option value="travel">旅行常用</option>
+              </select>
+            </label>
+            <label>
+              搜索单词
+              <input type="search" placeholder="输入英文或中文" onChange={(event) => searchWord(event.target.value)} />
+            </label>
+            <button className="btn primary" type="button" onClick={startQuiz}>
+              开始 4 选 1 测验
+            </button>
+          </div>
+
+          <div>
+            <h2>生词本</h2>
+            <p className="hint favorite-note">收藏的单词会保存在本机浏览器中。</p>
+          </div>
+          <div className="word-list">
+            {favorites.length ? (
+              favorites.map((item) => (
+                <div className="list-item" key={item[0]}>
+                  <strong>{item[0]}</strong>
+                  <span>{item[2]}</span>
                 </div>
-              </div>
-              <aside className="hours-card">
-                <h3>营业时间</h3>
-                <ul className="hours">
-                  <li>
-                    <span>周一</span>
-                    <strong>休息</strong>
-                  </li>
-                  <li>
-                    <span>周二至周五</span>
-                    <strong>10:00 - 20:00</strong>
-                  </li>
-                  <li>
-                    <span>周六至周日</span>
-                    <strong>09:30 - 21:00</strong>
-                  </li>
-                  <li>
-                    <span>猫咪安静时段</span>
-                    <strong>周二、周四上午</strong>
-                  </li>
-                </ul>
-                <p className="contact-line">
-                  电话： 021-6688-1024
-                  <br />
-                  微信： BubblePaws
-                </p>
-              </aside>
-            </div>
+              ))
+            ) : (
+              <p className="hint">还没有收藏。遇到总忘的单词，就点“加入生词”。</p>
+            )}
           </div>
-        </section>
+        </aside>
       </main>
-
-      <footer className="site-footer">
-        <div className="footer-inner">
-          <span>© 2026 泡泡爪印宠物洗护店</span>
-          <span>
-            图片来源：
-            <a
-              href="https://pixabay.com/photos/grooming-pet-salon-dog-hair-6894992/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Pixabay
-            </a>
-            、
-            <a
-              href="https://pixabay.com/photos/nail-clipping-dog-pet-care-6926857/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Pixabay
-            </a>
-          </span>
-        </div>
-      </footer>
-    </>
+    </div>
   );
 }

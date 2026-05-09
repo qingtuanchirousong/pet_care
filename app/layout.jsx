@@ -1,8 +1,8 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "泡泡爪印宠物洗护店",
-  description: "泡泡爪印宠物洗护店单页预约网站",
+  title: "英语单词记忆助手",
+  description: "一个支持释义回忆、生词本、本地进度和四选一测验的英语单词记忆助手。",
 };
 
 export default function RootLayout({ children }) {
